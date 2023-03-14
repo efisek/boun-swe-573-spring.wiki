@@ -35,7 +35,15 @@
 
 
 ## Elicitation questions
-What's the problem or need that this application will address?
+1. What is the problem or need that this app will address?
+2. Who are the stakeholders in this project?
+3. On which platform will the app run?
+4. How many people are expected to use this app?
+5. Will be there a reporting system? How will it work?
+6. Will the app access the location of the user?
+7. What will be the section in the app that users can navigate?
+8. Will the app have a friendship/following mechanism?
+
 
 ## Requirements
 ### Functional Requirements
@@ -69,6 +77,7 @@ What's the problem or need that this application will address?
 28. A user should be able to specify the location of the story.
 29. A user should be able to specify the geolocation by map.
 30. A user should be able to upload media including images, and audio.
+31. A user should be able to agree or disagree the occurrence of the story.
 
 #### System Requirements
 1. The system should allow three kinds of users to surf: admin, registered, and guest.
