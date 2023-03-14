@@ -23,9 +23,9 @@
 
 **User:** User describes people who have registered on the website with their valid e-mail and username.
 
-**Post:** Post describes the story that users share in the system.
+**Post:** Post describes the shared stories and related info in the system.
 
-**Content:** Content describes the stories that users have shared.
+**Content:** Content describes the social media information that users find in daily usage.
 
 **Feed:** The page for a list of followed users' posts.
 
@@ -46,30 +46,29 @@ What's the problem or need that this application will address?
 5. Users should be able to sign out from the system.
 6. Users should be able to create their own accounts and fill in their personal information.
 7. Users should be able to update their accounts.
-8. Users should be able to report inappropriate glimpses and users.
-9. Users should be able to set the information in their account to be public or private or draft.
-10. Users are able to set their privacy for each glimpse.
+8. Users should be able to report inappropriate content and users.
+9. Users should be able to set the information in their account to be a public or private or draft.
+10. Users are able to set their privacy for each content.
 11. Users are able to delete their accounts.
-12. Users should be able to create, edit and delete glimpses.
-13. Users should be able to tag glimpses.
-14. Users should be able to select category of glimpse while creating.
-15. Users should be able to view the glimpses they created and liked.
-16. Users should have draft box to save unfinished glimpses.
-17. Users should be able to like or dislike glimpses.
-18. Users should be able to add comments to the comment section of the glimpses.
+12. Users should be able to create, edit and delete content.
+13. Users should be able to tag posts.
+14. Users should be able to select a category of content while creating.
+15. Users should be able to view the contents they created and liked.
+16. Users should have a draft box to save the unfinished contents.
+17. Users should be able to like or dislike the content.
+18. Users should be able to add comments to the comment section of the posts.
 19. Users should be able to edit and delete their comments.
-20. Users should be able to follow other users activities.
-21. Users should be able to view the glimpses of people they follow.
-22. Users should be able to filter the glimpses on the feed by category.
-23. Users should be able see recommendations page.
+20. Users should be able to follow other users' activities.
+22. Users should be able to filter the contents on the feed by category.
+23. Users should be able to see the recommendations.
 24. Users should be provided with recommendations based on their preferences and restrictions.
-25. Users should be able to search for other users or glimpses.
-26. Users should have a feed where they can see their daily, weekly activities.
+25. Users should be able to search for other users or content.
+26. Users should have a feed where they can see their daily, and weekly activities.
 #### System Requirements
-1. The system should allow three kind of users to surf: admin, registered, guest.
+1. The system should allow three kinds of users to surf: admin, registered, and guest.
 2. The system should require email confirmation on signup.
 3. The system should provide users with a password recovery mechanism.
-4. The system should recommend glimpses to users.
+4. The system should recommend content to users.
 5. The system should be available in all languages.
 6. The system should have a web application.
 7. The system should keep passwords, encrypted in the database.
