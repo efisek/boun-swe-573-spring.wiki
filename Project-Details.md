@@ -67,7 +67,7 @@ What's the problem or need that this application will address?
 24. Users should be provided with recommendations based on their preferences and restrictions.
 25. Users should be able to search for other users or glimpses.
 26. Users should have a feed where they can see their daily, weekly activities.
-### System Requirements
+#### System Requirements
 1. The system should allow three kind of users to surf: admin, registered, guest.
 2. The system should require email confirmation on signup.
 3. The system should provide users with a password recovery mechanism.
@@ -76,13 +76,13 @@ What's the problem or need that this application will address?
 6. The system should have a web application.
 7. The system should keep passwords, encrypted in the database.
 
-## Non-Functional Requirements
-### Usability & Performance
+### Non-Functional Requirements
+#### Usability & Performance
 1. All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
 2. The website shall have the capacity for at least 5.000 logged-in users at any given time.
 3. The website must have at least  95% uptime.
 4. The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
-### Security
+#### Security
 1. The password information shall never be visible on any page of the website.
 2. The username and password records shall not be viewed or updated by unauthorized users.
 
