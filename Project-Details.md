@@ -33,6 +33,13 @@
 
 **Discover:** The page for a list of recommended posts for the specific user.
 
+**Date:**
+
+**Period:**
+
+**Date:**
+
+**Date:**
 
 ## Elicitation questions
 1. What is the problem or need that this app will address?
@@ -43,6 +50,9 @@
 6. Will the app access the location of the user?
 7. What will be the section in the app that users can navigate?
 8. Will the app have a friendship/following mechanism?
+9. Will there be a categorization for the posts?
+10. Will users be able to create new category types?
+11. Will the app have an admin role? What can the admin do and can't? 
 
 
 ## Requirements
