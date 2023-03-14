@@ -7,6 +7,7 @@
 6. Docker
 
 #Table of Content:
+
 1- Glossary
 
 2- Requirements
