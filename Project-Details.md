@@ -39,31 +39,31 @@ What's the problem or need that this application will address?
 ### Functional Requirements
 
 #### User Requirements
-1. Users should be able to register with an email and a password.
-2. Users should be able to log in with the email and password they had registered.
-3. Users should be able to change their password using their e-mail address and old password.
-4. Users should be able to change their password via a link sent to their registered e-mail by the system.
-5. Users should be able to sign out from the system.
-6. Users should be able to create their own accounts and fill in their personal information.
-7. Users should be able to update their accounts.
-8. Users should be able to report inappropriate content and users.
-9. Users should be able to set the information in their account to be a public or private or draft.
-10. Users are able to set their privacy for each content.
-11. Users are able to delete their accounts.
-12. Users should be able to create, edit and delete content.
-13. Users should be able to tag posts.
-14. Users should be able to select a category of content while creating.
-15. Users should be able to view the contents they created and liked.
-16. Users should have a draft box to save the unfinished contents.
-17. Users should be able to like or dislike the content.
-18. Users should be able to add comments to the comment section of the posts.
-19. Users should be able to edit and delete their comments.
-20. Users should be able to follow other users' activities.
-22. Users should be able to filter the contents on the feed by category.
-23. Users should be able to see the recommendations.
-24. Users should be provided with recommendations based on their preferences and restrictions.
-25. Users should be able to search for other users or content.
-26. Users should have a feed where they can see their daily, and weekly activities.
+1. A user should be able to register with an email and a password.
+2. A user should be able to log in with the email and password they had registered.
+3. A user should be able to change their password using their e-mail address and old password.
+4. A user should be able to change their password via a link sent to their registered e-mail by the system.
+5. A user should be able to sign out from the system.
+6. A user should be able to create his own account and fill in their personal information.
+7. A user should be able to update his account.
+8. A user should be able to report inappropriate content and users.
+10. A user should be able to set their privacy for each content.
+11. A user should be able to delete their accounts.
+12. A user should be able to create, edit and delete content.
+13. A user should be able to tag posts.
+14. A user should be able to select a category of content while creating.
+15. A user should be able to view the contents they created and liked.
+16. A user should have a draft box to save the unfinished contents.
+17. A user should be able to like or dislike the content.
+18. A user should be able to add comments to the comment section of the posts.
+19. A user should be able to edit and delete their comments.
+20. A user should be able to follow other users' activities.
+22. A user should be able to filter the contents on the feed by category.
+23. A user should be able to see the recommendations.
+24. A user should be provided with recommendations based on their preferences and restrictions.
+25. A user should be able to search for other users or content.
+26. A user should have a feed where they can see their daily, and weekly activities.
+27. A user should be able to specify the date for the story.
 #### System Requirements
 1. The system should allow three kinds of users to surf: admin, registered, and guest.
 2. The system should require email confirmation on signup.
