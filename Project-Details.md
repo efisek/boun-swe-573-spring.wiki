@@ -1,5 +1,5 @@
 
-#Table of Content:
+## Table of Content:
 
 1- Installments
 
@@ -73,6 +73,8 @@ The system should recommend glimpses to users.
 The system should be available in all languages.
 The system should have a web application.
 The system should keep passwords, encrypted in the database.
+
+## Non-Functional Requirements
 
 
 
