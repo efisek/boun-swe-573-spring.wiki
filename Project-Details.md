@@ -38,9 +38,9 @@
 What's the problem or need that this application will address?
 
 ## Requirements
-## Functional Requirements
+### Functional Requirements
 
-### User Requirements
+#### User Requirements
 1. Users should be able to register with an email and a password.
 2. Users should be able to log in with the email and password they had registered.
 3. Users should be able to change their password using their e-mail address and old password.
