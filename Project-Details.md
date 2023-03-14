@@ -43,7 +43,7 @@
 
 **Geolocation:**
 
-## Elicitation questions
+## Elicitation Questions
 1. What is the problem or need that this app will address?
 2. Who are the stakeholders in this project?
 3. On which platform will the app run?
