@@ -1,5 +1,5 @@
 
-## Table of Content:
+## Table of Contents:
 
 1- Installments
 
@@ -75,7 +75,12 @@ The system should have a web application.
 The system should keep passwords, encrypted in the database.
 
 ## Non-Functional Requirements
-
-
-
+### Usability & Performance
+1.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
+2.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
+3.	The website must have at least  95% uptime.
+4.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
+### Security
+1.	The password information shall never be visible on any page of the website.
+2.	The username and password records shall not be viewed or updated by unauthorized users.
 
