@@ -1,6 +1,5 @@
 
-
-##Table of Content:
+#Table of Content:
 
 1- Installments
 
@@ -21,19 +20,17 @@
 ## Glossary and Terminology
 Admin: The user role for people who has all authorization to use admin panel to make changes on the database including deleting glimpses and users, changing user roles.
 
+Guest: A user role for people who doesn't log in to the system.
+
+Registered User: A user role for people who loges in to the system after signing up.
+
 Discover: The page for list of recommended glimpses for the specific user.
 
 Feed: The page for list of followed user's glimpses.
 
 Glimpse: A glimpse is a collection of data in a certain format that consists of a title, description, URL and category.
 
-Guest: A user role for people who doesn't log in to the system.
 
-Space: A collective place for a group of people to talk about certain topics and moderated by the admin of the group.
-
-Space Admin: The admin role only for a specific space.
-
-Registered User: A user role for people who loges in to the system after signing up.
 
 ## Elicitation questions
 What's the problem or need that this application will address?
