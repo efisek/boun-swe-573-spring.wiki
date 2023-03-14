@@ -34,7 +34,7 @@ Registered User: A user role for people who loges in to the system after signing
 ## Requirements
 
 Functional Requirements
-### User Requirements:
+### User Requirements
 Users should be able to register with an email and a password.
 Users should be able to login with the email and password they had registered.
 Users should be able to change their password using their e-mail address and old password.
@@ -61,7 +61,7 @@ Users should be able see recommendations page.
 Users should be provided with recommendations based on their preferences and restrictions.
 Users should be able to search for other users or glimpses.
 Users should have a feed where they can see their daily, weekly activities.
-System Requirements:
+### System Requirements:
 The system should allow three kind of users to surf: admin, registered, guest.
 The system should require email confirmation on signup.
 The system should provide users with a password recovery mechanism.
@@ -69,10 +69,7 @@ The system should recommend glimpses to users.
 The system should be available in all languages.
 The system should have a web application.
 The system should keep passwords, encrypted in the database.
-Functional Requirements:
-System Requirements:
-Libraries and packages shouldn't have a security vulnerability.
-The system should use encryption to store passwords.
+
 ## Elicitation questions
 What's the problem or need that this application will address?
 Who are the stakeholders in this project?
@@ -94,3 +91,4 @@ Can users create new category types?
 Is there any similar app?
 How will the users interact with each other?
 Is there an admin role? What admin can do and can't?
+
