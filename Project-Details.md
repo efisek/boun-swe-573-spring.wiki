@@ -37,9 +37,11 @@
 
 **Period:**
 
-**Date:**
+**Time Interval:**
 
-**Date:**
+**Location:**
+
+**Geolocation:**
 
 ## Elicitation questions
 1. What is the problem or need that this app will address?
