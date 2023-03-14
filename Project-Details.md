@@ -65,7 +65,11 @@ What's the problem or need that this application will address?
 24. A user should be provided with recommendations based on their preferences and restrictions.
 25. A user should be able to search for other users or content.
 26. A user should have a feed where they can see their daily, and weekly activities.
-27. A user should be able to specify the date for the story.
+27. A user should be able to specify the time for the story in different resolutions.
+28. A user should be able to specify the location of the story.
+29. A user should be able to specify the geolocation by map.
+30. A user should be able to upload media including images, and audio.
+
 #### System Requirements
 1. The system should allow three kinds of users to surf: admin, registered, and guest.
 2. The system should require email confirmation on signup.
