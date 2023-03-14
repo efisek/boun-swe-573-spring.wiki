@@ -55,7 +55,8 @@
 9. Does the app have a categorization for the posts?
 10. Can users be able to create new category types?
 11. Does the app have an admin role? What can the admin do and can't? 
-12. Will the app have notifications?
+12. Does the app have notifications?
+13. What are the key data requirements to capture and store for future use?
 
 ## Requirements
 ### Functional Requirements
