@@ -32,8 +32,9 @@ Space Admin: The admin role only for a specific space.
 Registered User: A user role for people who loges in to the system after signing up.
 
 ## Requirements
-Functional Requirements:
-User Requirements:
+
+Functional Requirements
+### User Requirements:
 Users should be able to register with an email and a password.
 Users should be able to login with the email and password they had registered.
 Users should be able to change their password using their e-mail address and old password.
