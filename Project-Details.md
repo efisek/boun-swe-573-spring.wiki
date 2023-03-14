@@ -27,11 +27,9 @@
 
 **Content:** Content describes the stories that users have shared.
 
-**Glimpse:** A glimpse is a collection of data in a certain format that consists of a title, description, URL and category.
+**Feed:** The page for a list of followed users' posts.
 
-**Feed:** The page for list of followed user's glimpses.
-
-**Discover:** The page for list of recommended glimpses for the specific user.
+**Discover:** The page for a list of recommended posts for the specific user.
 
 
 ## Elicitation questions
