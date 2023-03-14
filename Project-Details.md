@@ -46,14 +46,14 @@
 2. Who are the stakeholders in this project?
 3. On which platform will the app run?
 4. How many people are expected to use this app?
-5. Will be there a reporting system? How will it work?
+5. Is there a reporting system? How will it work?
 6. Will the app access the location of the user?
-7. What will be the section in the app that users can navigate?
-8. Will the app have a friendship/following mechanism?
-9. Will there be a categorization for the posts?
-10. Will users be able to create new category types?
-11. Will the app have an admin role? What can the admin do and can't? 
-
+7. What are the sections in the app that users can navigate?
+8. Does the app have a friendship/following mechanism?
+9. Does the app have a categorization for the posts?
+10. Can users be able to create new category types?
+11. Does the app have an admin role? What can the admin do and can't? 
+12. Will the app have notifications?
 
 ## Requirements
 ### Functional Requirements
