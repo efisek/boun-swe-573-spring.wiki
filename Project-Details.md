@@ -18,21 +18,21 @@
 6. Docker
 
 ## Glossary and Terminology
-**Admin: The user role for people who has all authorization to use admin panel to make changes on the database including deleting glimpses and users, changing user roles.
+**Admin:** The user role for people who has all authorization to use admin panel to make changes on the database including deleting glimpses and users, changing user roles.
 
-**Guest: A user role for people who doesn't log in to the system.
+**Guest:** A user role for people who doesn't log in to the system.
 
-**User: User describes people who have registered the website with their valid e-mail and username.
+**User:** User describes people who have registered the website with their valid e-mail and username.
 
-**Post: Post describes the content that users shares in the system.
+**Post:** Post describes the content that users shares in the system.
 
-**Content: Content describes the social media information that users have find in their daily social media journey.
+**Content:** Content describes the social media information that users have find in their daily social media journey.
 
-**Glimpse: A glimpse is a collection of data in a certain format that consists of a title, description, URL and category.
+**Glimpse:** A glimpse is a collection of data in a certain format that consists of a title, description, URL and category.
 
-**Feed: The page for list of followed user's glimpses.
+**Feed:** The page for list of followed user's glimpses.
 
-**Discover: The page for list of recommended glimpses for the specific user.
+**Discover:** The page for list of recommended glimpses for the specific user.
 
 
 ## Elicitation questions
