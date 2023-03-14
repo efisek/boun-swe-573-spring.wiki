@@ -1,3 +1,14 @@
+
+
+#Table of Content:
+1- Installments
+
+2- Glossary
+
+3- Elicitation Questions
+
+4- Requirements
+
 ## Installments
 1. Python
 2. Django
@@ -5,14 +16,6 @@
 4. JavaScript
 5. React
 6. Docker
-
-#Table of Content:
-
-1- Glossary
-
-2- Elicitation Questions
-
-3- Requirements
 
 ## Glossary and Terminology
 Admin: The user role for people who has all authorization to use admin panel to make changes on the database including deleting glimpses and users, changing user roles.
