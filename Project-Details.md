@@ -3,7 +3,7 @@
 
 1- Installments
 
-2- Glossary
+2- Glossary & Terminology
 
 3- Elicitation Questions
 
@@ -18,18 +18,21 @@
 6. Docker
 
 ## Glossary and Terminology
-Admin: The user role for people who has all authorization to use admin panel to make changes on the database including deleting glimpses and users, changing user roles.
+**Admin: The user role for people who has all authorization to use admin panel to make changes on the database including deleting glimpses and users, changing user roles.
 
-Guest: A user role for people who doesn't log in to the system.
+**Guest: A user role for people who doesn't log in to the system.
 
-Registered User: A user role for people who loges in to the system after signing up.
+**User: User describes people who have registered the website with their valid e-mail and username.
 
-Discover: The page for list of recommended glimpses for the specific user.
+**Post: Post describes the content that users shares in the system.
 
-Feed: The page for list of followed user's glimpses.
+**Content: Content describes the social media information that users have find in their daily social media journey.
 
-Glimpse: A glimpse is a collection of data in a certain format that consists of a title, description, URL and category.
+**Glimpse: A glimpse is a collection of data in a certain format that consists of a title, description, URL and category.
 
+**Feed: The page for list of followed user's glimpses.
+
+**Discover: The page for list of recommended glimpses for the specific user.
 
 
 ## Elicitation questions
@@ -40,7 +43,9 @@ What's the problem or need that this application will address?
 
 ### User Requirements
 Users should be able to register with an email and a password.
+
 Users should be able to login with the email and password they had registered.
+
 Users should be able to change their password using their e-mail address and old password.
 Users should be able to change their password via a link sent to their registered e-mail by the system.
 Users should be able to sign out from the system.
