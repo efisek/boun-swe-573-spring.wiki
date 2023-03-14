@@ -1,4 +1,4 @@
-## Table of Contents:
+## Table of Contents
 
 1- Installments
 
@@ -17,13 +17,15 @@
 6. Docker
 
 ## Glossary and Terminology
-**Admin:** The user role for people who has all authorization to use the admin panel to make changes to the database including deleting glimpses and users, and changing user roles.
+**Admin:** The user role for people who has all authorization to use the admin panel to make changes to the database including deleting posts and users, and changing user roles.
 
 **Guest:** A user role is for people who does not log in to the system.
 
 **User:** User describes people who have registered on the website with their valid e-mail and username.
 
 **Post:** Post describes the shared stories and related info in the system.
+
+**Story:** Story describes the related content which is based on the user's memory.
 
 **Content:** Content describes the social media information that users find in daily usage.
 
